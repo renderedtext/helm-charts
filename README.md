@@ -14,3 +14,8 @@ helm repo add renderedtext https://renderedtext.github.io/helm-charts
 ```
 
 You can use `helm search repo renderedtext` to see the charts.
+
+## License
+
+These Helm charts are licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE)
+for the full text.
